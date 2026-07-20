@@ -1,0 +1,229 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4f46e5,#7c3aed,#2563eb);
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:rgba(255,255,255,.96);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.header h1{
+    color:#4f46e5;
+    font-size:2rem;
+}
+
+.header p{
+    color:#666;
+    margin-top:8px;
+}
+
+.student-info,
+.input-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    margin-bottom:20px;
+}
+
+input,
+select{
+    padding:14px;
+    border:2px solid #ddd;
+    border-radius:12px;
+    font-size:15px;
+    transition:.3s;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#4f46e5;
+    box-shadow:0 0 8px rgba(79,70,229,.25);
+}
+
+button{
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:#4f46e5;
+    color:white;
+    font-size:15px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(79,70,229,.35);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+th{
+    background:#4f46e5;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:14px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+tr:hover{
+    background:#f3f4ff;
+}
+
+.result{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:18px;
+    margin-top:30px;
+}
+
+.card{
+    background:#f8f9ff;
+    padding:20px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 6px 12px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#555;
+    margin-bottom:10px;
+}
+
+.card h2,
+.card h1{
+    color:#4f46e5;
+}
+
+.cgpa-card{
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+}
+
+.cgpa-card h3,
+.cgpa-card h1{
+    color:white;
+}
+
+.actions{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.actions button:nth-child(1){
+    background:#16a34a;
+}
+
+.actions button:nth-child(2){
+    background:#dc2626;
+}
+
+.actions button:nth-child(3){
+    background:#111827;
+}
+
+@media(max-width:768px){
+
+    .container{
+        padding:18px;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    .header h1{
+        font-size:1.6rem;
+    }
+}
+
+@media print{
+
+    body{
+        background:white;
+    }
+
+    .actions,
+    .input-box,
+    .student-info{
+        display:none;
+    }
+
+    .container{
+        box-shadow:none;
+    }
+}
+
+/* Dark Mode */
+
+.dark{
+    background:#111827;
+}
+
+.dark .container{
+    background:#1f2937;
+}
+
+.dark input,
+.dark select{
+    background:#374151;
+    color:white;
+    border-color:#555;
+}
+
+.dark table{
+    color:white;
+}
+
+.dark td{
+    border-color:#444;
+}
+
+.dark .card{
+    background:#374151;
+}
+
+.dark .header p,
+.dark .card h3{
+    color:#ddd;
+}
+
+.dark .header h1,
+.dark .card h2,
+.dark .card h1{
+    color:white;
+}
